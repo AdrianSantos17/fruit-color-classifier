@@ -1,0 +1,17 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Arduino build artifacts
+build/
+*.elf
+*.hex
+*.bin
+# Local captures and configuration
+captures/
+.env
+.vscode/
+.idea/
+.DS_Store
